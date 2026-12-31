@@ -28,20 +28,6 @@
     ]
   },
   "model": "opus[1m]",
-  "hooks": {
-    "Stop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"$HOME\"/.claude/hooks/verify-before-stop.sh",
-            "timeout": 15,
-            "statusMessage": "Checking whether verification is needed..."
-          }
-        ]
-      }
-    ]
-  },
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true,
     "codex@openai-codex": true,

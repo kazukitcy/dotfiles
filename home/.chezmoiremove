@@ -1,3 +1,5 @@
 .config/aqua
 .config/zsh/plugins/aqua.zsh
-.codex/hooks/verify-before-stop.sh
+.claude/hooks
+.codex/hooks.json
+.codex/hooks
