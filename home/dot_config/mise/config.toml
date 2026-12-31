@@ -12,7 +12,7 @@ rust = "1.98.1"
 # Tools
 "aqua:anthropics/claude-code" = "2.1.358"
 "aqua:ast-grep/ast-grep" = "0.51.4"
-"aqua:aws/aws-cli" = { version = "2.37.9", symlink_bins = true }
+"aqua:aws/aws-cli" = { version = "2.44.11", symlink_bins = true }
 "aqua:bufbuild/buf" = "1.76.0"
 "aqua:casey/just" = "1.58.0"
 "aqua:cli/cli" = "2.102.0"
